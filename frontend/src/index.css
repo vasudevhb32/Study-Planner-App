@@ -1,0 +1,60 @@
+:root {
+  font-family: 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 500;
+
+  color: #1a1a1a;
+  background-color: #f7f3e8;
+  /* Retro Cream */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  /* Retro dotted background */
+  background-image: radial-gradient(#d1cfc7 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+h1 {
+  font-size: 4rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+  color: #000;
+  margin-bottom: 30px;
+  text-shadow: 4px 4px 0px #ffde59;
+  /* Retro Yellow Shadow */
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 700;
+  text-transform: uppercase;
+  transition: all 0.1s ease;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color: #f7f3e8;
+    background-color: #1a1a1a;
+  }
+
+  body {
+    background-image: radial-gradient(#333 1px, transparent 1px);
+  }
+
+  h1 {
+    color: #fff;
+    text-shadow: 4px 4px 0px #646cff;
+  }
+}
